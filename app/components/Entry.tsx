@@ -16,9 +16,9 @@ export const Entry: React.FC<EntryProps> = ({
   imageSize,
 }) => {
   return (
-    <div className="border h-full w-full">
+    <div className="border h-full w-full font-arimo">
       <p className="font-bold text-2xl">{date}</p>
-      <p className="">{text}</p>
+      <p className="font-bold text-neutral-800">{text}</p>
       <Image
         src={image}
         alt="Entry Image"
